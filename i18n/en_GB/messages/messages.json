@@ -89,6 +89,7 @@
   "contact_form_reason_label": "Reason for cancellation",
   "contact_form_reason_placeholder": "Please select a reason",
   "contact_form_reason_error": "You must select a reason.",
+  "contact_form_disabled": "Our contact form is temporarily unavailable. You can still reach us by email at {contactEmail}.",
 
   "contact_sidebar_title": "Questions or Comments?",
   "contact_sidebar_image_alt": "Our service team",
