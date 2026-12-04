@@ -89,6 +89,7 @@
   "contact_form_reason_label": "Grund für die Kündigung",
   "contact_form_reason_placeholder": "Bitte wählen Sie einen Grund aus",
   "contact_form_reason_error": "Sie müssen einen Grund auswählen.",
+  "contact_form_disabled": "Unser Kontaktformular ist vorübergehend nicht verfügbar. Sie erreichen uns weiterhin per E-Mail unter {contactEmail}.",
 
   "contact_sidebar_title": "Fragen oder Anmerkungen?",
   "contact_sidebar_image_alt": "Unser Service-Team",
