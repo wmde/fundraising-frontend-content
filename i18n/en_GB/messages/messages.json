@@ -398,6 +398,12 @@
 
   "donation_rejected_limit": "You donated very recently. To avoid accidental repeat donations, you can only donate approximately once every 30 minutes.",
 
+  "donation_form_is_anonymous_title": "Personal information",
+  "donation_form_is_anonymous_with_data": "With address",
+  "donation_form_is_anonymous_without_data": "No address",
+  "donation_form_is_anonymous_error": "Please select whether you would like to share your address data (e.g. for a donation receipt).",
+  "donation_form_is_anonymous_disclaimer": "Direct debit requires an address.",
+
   "compact_donation_form_payment_heading": "In Brief",
   "compact_donation_form_payment_blurb": "Your donation helps strengthen free access to knowledge. Thank you!",
   "compact_donation_form_name_heading": "Name & E-Mail",
