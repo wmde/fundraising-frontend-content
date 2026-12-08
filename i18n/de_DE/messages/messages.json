@@ -396,8 +396,8 @@
   "donation_rejected_limit": "Sie haben vor sehr kurzer Zeit bereits gespendet. Bitte warten Sie ca. 30 Minuten. Damit wollen wir sicherstellen, dass nicht aus Versehen mehrfach gespendet wird.",
 
   "donation_form_is_anonymous_title": "Ihre Kontaktdaten",
-  "donation_form_is_anonymous_with_data": "Mit Adresse",
-  "donation_form_is_anonymous_without_data": "Ohne Adresse",
+  "donation_form_is_anonymous_with_data": "Mit Kontaktdaten",
+  "donation_form_is_anonymous_without_data": "Ohne Kontaktdaten",
   "donation_form_is_anonymous_error": "Bitte wählen Sie, ob Sie mit oder ohne Adresse spenden möchten. (z. B. für die Spendenquittung)",
   "donation_form_is_anonymous_disclaimer": "Lastschrift ist nur mit Angabe einer Adresse möglich.",
 
