@@ -398,7 +398,7 @@
 
   "donation_rejected_limit": "You donated very recently. To avoid accidental repeat donations, you can only donate approximately once every 30 minutes.",
 
-  "donation_form_is_anonymous_title": "You're Contact Information",
+  "donation_form_is_anonymous_title": "Your Contact Information",
   "donation_form_is_anonymous_with_data": "With contact info",
   "donation_form_is_anonymous_without_data": "Without contact info",
   "donation_form_is_anonymous_error": "Please select whether you would like to share your address data (e.g. for a donation receipt).",
