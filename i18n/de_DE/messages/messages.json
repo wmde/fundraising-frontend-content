@@ -468,9 +468,9 @@
   "membership_form_email_error": "Bitte geben Sie eine gültige E-Mail-Adresse an.",
   "membership_form_address_type_company_disabled_info": "Die aktive Mitgliedschaft ist nur für Privatpersonen verfügbar.",
 
-  "membership_form_detailed_info_box_heading": "Fördermitgliedschaft wirkt",
-  "membership_form_detailed_info_box_collapsed_info_text": "Regelmäßige Förderbeiträge unterstützen unseren gemeinnützigen Verein besonders nachhaltig. Sie ermöglichen eine verlässliche Planung unserer Aktivitäten für die langfristige Entwicklung von Wikipedia und der anderen Wikimedia-Projekte.",
-  "membership_form_detailed_info_box_expanded_info_text": "Regelmäßige Förderbeiträge unterstützen unseren gemeinnützigen Verein besonders nachhaltig. Sie ermöglichen eine verlässliche Planung unserer Aktivitäten für die langfristige Entwicklung von Wikipedia und der anderen Wikimedia-Projekte.",
+  "membership_form_detailed_info_box_heading": "Ihre Fördermitgliedschaft für eine starke Wikipedia",
+  "membership_form_detailed_info_box_collapsed_info_text": "Regelmäßige Förderbeiträge unterstützen uns besonders nachhaltig. Sie ermöglichen eine verlässliche Planung unserer Aktivitäten für die langfristige Entwicklung von Wikipedia und der anderen Wikimedia-Projekte.",
+  "membership_form_detailed_info_box_expanded_info_text": "Regelmäßige Förderbeiträge unterstützen uns besonders nachhaltig. Sie ermöglichen eine verlässliche Planung unserer Aktivitäten für die langfristige Entwicklung von Wikipedia und der anderen Wikimedia-Projekte.",
 
   "membership_form_detailed_info_box_category_1": "Weiterentwicklung",
   "membership_form_detailed_info_box_category_1_headline": " von Technik und Software",
@@ -478,7 +478,7 @@
 
   "membership_form_detailed_info_box_category_2": "Schutz",
   "membership_form_detailed_info_box_category_2_headline": " der Freiwilligen",
-  "membership_form_detailed_info_box_category_2_text_expanded": "Sie helfen uns, die Freiwilligen vor Versuchen von Einschüchterung zu schützen: technisch, aber auch juristisch. Das wird in Zeiten „alternative Fakten“ immer wichtiger.",
+  "membership_form_detailed_info_box_category_2_text_expanded": "Sie helfen uns, die Freiwilligen vor Versuchen von Einschüchterung zu schützen: technisch, aber auch juristisch. Das wird in Zeiten „alternativer Fakten“ immer wichtiger.",
 
   "membership_form_detailed_info_box_category_3": "Wissensgerechtigkeit",
   "membership_form_detailed_info_box_category_3_headline": " für alle – weltweit",
@@ -493,7 +493,7 @@
   "membership_form_reasons_06": "Einladungen zu Wikimedia-Veranstaltungen",
 
   "membership_form_sidebar_title": "In bester Gesellschaft",
-  "membership_form_sidebar_text": "Über 113.000 Menschen unterstützen uns als Fördermitglieder. Als Teil  dieser Gemeinschaft können Sie mitreden und bekommen einen exklusiven Einblick in die Welt hinter Wikipedia.",
+  "membership_form_sidebar_text": "Über 118.000 Menschen unterstützen uns als Fördermitglieder. Als Teil  dieser Gemeinschaft können Sie mitreden und bekommen einen exklusiven Einblick in die Welt hinter Wikipedia.",
 
 
   "membership_form_birth_date_label": "Geburtsdatum (optional)",
